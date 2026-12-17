@@ -1,0 +1,10 @@
+{
+	"id": "mc-forgettables-companion",
+	"name": "Modern Chapter Companion",
+	"version": "1.0.1",
+	"minAppVersion": "1.8.0",
+	"description": "Character sheet for the MC: Forgettables homebrew TTRPG system.",
+	"author": "A88ODON",
+	"authorUrl": "https://github.com/A88ODON",
+	"isDesktopOnly": false
+}

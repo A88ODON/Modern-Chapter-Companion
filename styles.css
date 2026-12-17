@@ -1,0 +1,281 @@
+.mc-sheet {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow-y: auto;
+	padding: 8px;
+}
+
+.mc-page1-top {
+	display: flex;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+
+.mc-col-left,
+.mc-col-right {
+	flex: 1;
+	min-width: 260px;
+}
+
+.mc-portrait {
+	max-width: 100%;
+	border-radius: 6px;
+	margin-bottom: 6px;
+}
+
+.mc-portrait-placeholder {
+	width: 100%;
+	height: 160px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--background-secondary);
+	border-radius: 6px;
+	opacity: 0.6;
+	margin-bottom: 6px;
+}
+
+.mc-field {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 6px;
+}
+
+.mc-field label {
+	font-size: 0.8em;
+	opacity: 0.75;
+	margin-bottom: 2px;
+}
+
+.mc-field input,
+.mc-field textarea {
+	width: 100%;
+}
+
+.mc-list-field textarea {
+	min-height: 70px;
+	resize: vertical;
+}
+
+.mc-hp-row {
+	display: flex;
+	flex-direction: column;
+	margin: 8px 0 4px 0;
+}
+
+.mc-bar-outer {
+	width: 100%;
+	height: 14px;
+	background: var(--background-modifier-border);
+	border-radius: 7px;
+	overflow: hidden;
+	margin-top: 4px;
+}
+
+.mc-bar-fill {
+	height: 100%;
+	transition: width 0.15s ease;
+}
+
+.mc-hp-fill {
+	background: #c0392b;
+}
+
+.mc-mana-fill {
+	background: #2980b9;
+}
+
+.mc-portrait-dropzone {
+	border: 2px dashed transparent;
+	border-radius: 6px;
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mc-dropzone-active {
+	border-color: var(--interactive-accent);
+	background: var(--background-modifier-hover);
+}
+
+.mc-hp-controls {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.mc-hp-controls input {
+	width: 70px;
+}
+
+.mc-defense-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.mc-defense-row .mc-field {
+	min-width: 90px;
+}
+
+.mc-computed-field {
+	font-size: 0.85em;
+	opacity: 0.8;
+	align-self: center;
+	min-width: 140px;
+}
+
+.mc-stats-section {
+	margin-top: 16px;
+}
+
+.mc-stat-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.mc-stat-label {
+	width: 32px;
+	font-weight: bold;
+}
+
+.mc-stat-score-input {
+	width: 55px;
+}
+
+.mc-stat-mod {
+	width: 55px;
+	opacity: 0.8;
+	font-size: 0.85em;
+}
+
+.mc-stat-bar-outer {
+	flex: 1;
+	height: 10px;
+	margin-top: 0;
+}
+
+.mc-stat-bar-fill {
+	background: #8e44ad;
+}
+
+.mc-bottom-section {
+	margin-top: 16px;
+}
+
+.mc-equipment-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 6px 12px;
+}
+
+.mc-character-switcher {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.mc-character-select {
+	min-width: 160px;
+}
+
+.mc-new-character-input {
+	width: 160px;
+}
+
+.mc-delete-character-btn {
+	color: var(--text-error);
+}
+
+.mc-empty-state {
+	opacity: 0.7;
+	font-style: italic;
+	padding: 16px 0;
+}
+
+.mc-xp-fill {
+	background: #27ae60;
+}
+
+.mc-xp-row {
+	margin-bottom: 10px;
+}
+
+/* v1.2: linkable fields — rendered markdown display, click to edit.
+   Kept visually quiet so links don't clutter the sheet: same font size
+   and color as plain text, with underline only (no link-blue) until hover. */
+.mc-linkable-display,
+.mc-linkable-list-display {
+	min-height: 1.6em;
+	padding: 2px 4px;
+	border-radius: 4px;
+	cursor: text;
+	transition: background-color 0.1s ease;
+}
+
+.mc-linkable-display:hover,
+.mc-linkable-list-display:hover {
+	background: var(--background-modifier-hover);
+}
+
+.mc-linkable-display p,
+.mc-linkable-list-line p {
+	margin: 0;
+	display: inline;
+}
+
+.mc-linkable-list-line {
+	padding: 1px 0;
+}
+
+.mc-linkable-empty {
+	opacity: 0.45;
+	font-style: italic;
+	font-size: 0.85em;
+}
+
+.mc-linkable-field a.internal-link,
+.mc-linkable-field a.external-link {
+	text-decoration: underline;
+	color: inherit;
+}
+
+.mc-linkable-field a.internal-link:hover,
+.mc-linkable-field a.external-link:hover {
+	color: var(--interactive-accent);
+}
+
+.mc-tag-swatch {
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	flex-shrink: 0;
+	border: 1px solid var(--background-modifier-border);
+}
+
+.mc-tag-label {
+	font-size: 0.85em;
+	opacity: 0.85;
+}
+
+.mc-tag-field-row {
+	display: flex;
+	gap: 10px;
+	align-items: flex-end;
+}
+
+.mc-tag-field-row .mc-field {
+	flex: 1;
+}
+
+.mc-tag-field-row input[type="color"] {
+	width: 100%;
+	padding: 0;
+	height: 28px;
+}
